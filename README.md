@@ -1,2 +1,1 @@
-# BookHaven
-A shopping book site
+BookHaven is a modern online bookstore and learning platform that allows users to explore books, discover new reads, manage their shopping carts, and access educational resources. It also features an admin dashboard for managing books, inventory, orders, and sales information. Built with React, JavaScript, HTML and CSS.
